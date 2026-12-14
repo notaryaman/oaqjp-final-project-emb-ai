@@ -1,0 +1,3 @@
+>>> from EmotionDetection import emotion_detector
+>>> emotion_detector("I hate working long hours")
+{'anger': 0.9631753, 'disgust': 0.008504106, 'fear': 0.01011728, 'joy': 0.003480604, 'sadness': 0.04633832, 'dominant_emotion': 'anger'}
